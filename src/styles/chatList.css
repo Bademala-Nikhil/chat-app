@@ -1,0 +1,42 @@
+.chatlist {
+  width: 320px;
+  border-right: 1px solid #6cd3e6;
+  background: #7dd0db;
+  display: flex;
+  flex-direction: column;
+}
+
+.chatlist input {
+  margin: 12px;
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: 1px solid #69a6b1;
+  font-size: 14px;
+}
+
+.chat-item {
+  padding: 14px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.chat-item:hover {
+  background: #84afdb;
+}
+
+.chat-item.active {
+  background: #7a8fb1;
+}
+
+.chat-name {
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.chat-status {
+  font-size: 12px;
+  color: #345eb3;
+}

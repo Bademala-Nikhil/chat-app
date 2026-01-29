@@ -1,0 +1,56 @@
+:root {
+  --bg: #f5f7fb;
+  --panel: #ffffff;
+  --border: #e6e8ef;
+  --text: #1a1a1a;
+  --muted: #6b7280;
+  --primary: #3b82f6;
+  --incoming: #f1f5f9;
+  --outgoing: #3b82f6;
+}
+
+/* DARK MODE */
+[data-theme="dark"] {
+  --bg: #0f172a;
+  --panel: #020617;
+  --border: #1e293b;
+  --text: #e5e7eb;
+  --muted: #94a3b8;
+  --incoming: #1e293b;
+  --outgoing: #2563eb;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Inter, system-ui, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+}
+
+.app {
+  display: grid;
+  grid-template-columns: 72px 320px 1fr;
+  height: 100vh;
+}
+
+@media (max-width: 768px) {
+  .app {
+    grid-template-columns: 1fr;
+  }
+
+  .sidebar {
+    display: none;
+  }
+
+  .chat-list {
+    display: none;
+  }
+
+  .chat-window {
+    width: 100%;
+  }
+}
